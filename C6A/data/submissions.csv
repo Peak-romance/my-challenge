@@ -1,0 +1,428 @@
+submission_id,student_id,class_name,challenge_id,series,challenge_title,deadline,submitted_at,hours_before_deadline,is_late,revision_no,status,review_state,ai_score,teacher_score,missing_deliverables,missing_count,deliverables_required,github_repo_url,ai_log_chars,aar_chars
+sub-20261001-0001,S01,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T19:30:13,4.48,False,1,checked,completed,79.4,76.9,,0,4,https://github.com/Peak-romance/my-challenge,259,926
+sub-20261002-0001,S03,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T18:09:04,5.83,False,1,checked,completed,83.9,82.3,,0,4,https://github.com/Peak-romance/my-challenge,1141,1366
+sub-20261003-0001,S04,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-17T21:54:29,74.08,False,1,checked,completed,95.6,93.2,,0,4,https://github.com/Peak-romance/my-challenge,2697,1423
+sub-20261004-0001,S05,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-16T14:21:14,105.63,False,1,checked,completed,82.5,79.4,,0,4,https://github.com/Peak-romance/my-challenge,2336,1693
+sub-20261005-0001,S06,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T22:28:54,1.5,False,1,needs_revision,returned_for_revision,54.1,43.4,AAR|demo,2,4,https://github.com/Peak-romance/my-challenge,1358,0
+sub-20261006-0001,S07,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-16T21:07:59,98.85,False,1,checked,completed,80.3,75.0,,0,4,https://github.com/Peak-romance/my-challenge,2934,1970
+sub-20261007-0001,S08,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-15T15:14:03,128.75,False,1,checked,completed,73.5,67.6,,0,4,https://github.com/Peak-romance/my-challenge,1719,1420
+sub-20261008-0001,S09,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T17:56:43,6.04,False,1,checked,completed,70.2,69.2,,0,4,https://github.com/Peak-romance/my-challenge,2534,805
+sub-20261009-0001,S10,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T19:24:11,4.58,False,1,checked,completed,79.7,77.9,,0,4,https://github.com/Peak-romance/my-challenge,1571,629
+sub-20261010-0001,S11,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-21T22:06:45,-22.13,True,1,checked,completed,83.0,73.4,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,433
+sub-20261011-0001,S12,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-18T03:04:08,68.91,False,1,checked,completed,82.4,79.0,,0,4,https://github.com/Peak-romance/my-challenge,927,518
+sub-20261012-0001,S13,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-17T14:41:53,81.29,False,1,checked,completed,94.1,83.0,demo,1,4,https://github.com/Peak-romance/my-challenge,2502,2001
+sub-20261013-0001,S14,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-21T15:58:28,-15.99,True,1,needs_revision,returned_for_revision,69.4,57.6,demo,1,4,https://github.com/Peak-romance/my-challenge,626,979
+sub-20261014-0002,S14,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-22T23:52:21,-47.89,True,2,checked,completed,82.4,70.8,demo,1,4,https://github.com/Peak-romance/my-challenge,1258,894
+sub-20261015-0001,S15,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T16:20:11,7.65,False,1,checked,completed,83.7,81.0,,0,4,https://github.com/Peak-romance/my-challenge,1389,1744
+sub-20261016-0001,S16,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-17T19:07:53,76.85,False,1,needs_revision,returned_for_revision,64.8,51.2,README|AAR|demo,3,4,https://github.com/Peak-romance/my-challenge,1582,0
+sub-20261017-0002,S16,一班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-19T04:42:46,43.27,False,2,checked,completed,71.0,63.9,demo,1,4,https://github.com/Peak-romance/my-challenge,924,1241
+sub-20261018-0001,S17,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T17:53:48,6.09,False,1,checked,completed,84.9,75.1,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,126
+sub-20261019-0001,S18,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T21:29:10,2.5,False,1,checked,completed,84.1,80.2,,0,4,https://github.com/Peak-romance/my-challenge,1316,1519
+sub-20261020-0001,S20,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-18T03:12:03,68.78,False,1,needs_revision,returned_for_revision,79.9,66.4,README|AI日志,2,4,https://github.com/Peak-romance/my-challenge,0,902
+sub-20261021-0001,S21,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T22:49:09,1.16,False,1,checked,completed,67.5,65.7,,0,4,https://github.com/Peak-romance/my-challenge,652,1437
+sub-20261022-0001,S22,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T12:10:05,11.82,False,1,needs_revision,returned_for_revision,66.5,58.2,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1169
+sub-20261023-0001,S23,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T22:28:25,1.51,False,1,checked,completed,75.9,72.0,,0,4,https://github.com/Peak-romance/my-challenge,1087,1238
+sub-20261024-0001,S24,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-18T16:41:16,55.3,False,1,checked,completed,82.7,77.2,,0,4,https://github.com/Peak-romance/my-challenge,1012,1428
+sub-20261025-0001,S25,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-18T01:00:51,70.97,False,1,checked,completed,83.8,82.6,,0,4,https://github.com/Peak-romance/my-challenge,2486,1855
+sub-20261026-0001,S26,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T18:57:34,5.02,False,1,checked,completed,75.5,69.9,AAR,1,4,https://github.com/Peak-romance/my-challenge,2227,0
+sub-20261027-0001,S27,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-18T17:37:33,54.36,False,1,checked,completed,87.6,77.1,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1217
+sub-20261028-0001,S28,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T13:57:30,10.02,False,1,checked,completed,68.1,60.1,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1811
+sub-20261029-0001,S29,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-16T01:08:58,118.83,False,1,checked,completed,93.3,88.2,,0,4,https://github.com/Peak-romance/my-challenge,1696,1389
+sub-20261030-0001,S30,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T20:29:01,3.5,False,1,checked,completed,60.2,60.6,,0,4,https://github.com/Peak-romance/my-challenge,2527,1559
+sub-20261031-0001,S31,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-15T05:04:50,138.9,False,1,checked,completed,93.5,88.9,,0,4,https://github.com/Peak-romance/my-challenge,2154,2237
+sub-20261032-0001,S32,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T22:55:18,1.06,False,1,needs_revision,returned_for_revision,80.3,62.7,README|AI日志|AAR,3,4,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261033-0002,S32,二班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-22T23:22:09,-47.39,True,2,needs_revision,returned_for_revision,88.7,73.0,README|AI日志|AAR,3,4,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261034-0001,S33,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-17T10:05:02,85.9,False,1,checked,completed,75.1,72.4,,0,4,https://github.com/Peak-romance/my-challenge,1938,477
+sub-20261035-0001,S34,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T20:35:59,3.38,False,1,needs_revision,returned_for_revision,64.6,47.8,AAR|demo,2,4,https://github.com/Peak-romance/my-challenge,1715,0
+sub-20261036-0002,S34,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-21T17:21:37,-17.38,True,2,checked,completed,77.4,72.1,demo,1,4,https://github.com/Peak-romance/my-challenge,1556,1258
+sub-20261037-0001,S35,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-22T00:36:50,-24.63,True,1,needs_revision,returned_for_revision,62.8,57.1,AAR,1,4,https://github.com/Peak-romance/my-challenge,79,0
+sub-20261038-0001,S36,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-15T13:15:22,130.73,False,1,checked,completed,87.3,82.7,README,1,4,https://github.com/Peak-romance/my-challenge,2168,2055
+sub-20261039-0001,S37,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-16T18:19:10,101.66,False,1,checked,completed,78.0,73.6,,0,4,https://github.com/Peak-romance/my-challenge,1964,1519
+sub-20261040-0001,S38,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-18T21:51:17,50.13,False,1,checked,completed,87.1,82.5,,0,4,https://github.com/Peak-romance/my-challenge,1556,2087
+sub-20261041-0001,S39,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-16T16:24:23,103.58,False,1,checked,completed,90.3,89.5,,0,4,https://github.com/Peak-romance/my-challenge,1916,1790
+sub-20261042-0001,S40,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-16T04:01:04,115.97,False,1,checked,completed,79.8,65.0,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1477
+sub-20261043-0001,S41,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-18T14:21:12,57.63,False,1,checked,completed,77.5,67.1,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1233
+sub-20261044-0001,S43,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-18T08:58:19,63.01,False,1,checked,completed,85.4,82.9,,0,4,https://github.com/Peak-romance/my-challenge,1311,1532
+sub-20261045-0001,S44,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-15T15:20:33,128.64,False,1,checked,completed,83.5,81.5,,0,4,https://github.com/Peak-romance/my-challenge,2857,1749
+sub-20261046-0001,S46,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T17:32:45,6.44,False,1,needs_revision,returned_for_revision,77.9,61.1,AI日志|AAR,2,4,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261047-0001,S47,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-20T22:06:19,1.88,False,1,checked,completed,71.7,64.5,AAR,1,4,https://github.com/Peak-romance/my-challenge,1714,0
+sub-20261048-0001,S48,三班,ch-01,C3,数据叙事与可视化看板,2026-09-20T23:59:00,2026-09-18T09:48:32,62.17,False,1,checked,completed,82.1,72.8,AAR,1,4,https://github.com/Peak-romance/my-challenge,1509,0
+sub-20261049-0001,S01,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-09-29T23:38:29,72.34,False,1,checked,completed,94.4,92.9,AAR,1,5,https://github.com/Peak-romance/my-challenge,1951,0
+sub-20261050-0001,S02,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-09-29T15:39:40,80.32,False,1,checked,completed,91.1,88.5,,0,5,https://github.com/Peak-romance/my-challenge,1688,2283
+sub-20261051-0001,S03,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T21:50:38,2.14,False,1,checked,completed,79.6,75.5,,0,5,https://github.com/Peak-romance/my-challenge,1134,1300
+sub-20261052-0001,S04,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-09-28T10:31:12,109.46,False,1,checked,completed,86.7,71.3,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,941
+sub-20261053-0001,S05,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T21:00:43,2.97,False,1,checked,completed,74.8,61.6,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,953
+sub-20261054-0001,S06,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-09-28T16:59:31,102.99,False,1,needs_revision,returned_for_revision,59.3,48.3,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1243
+sub-20261055-0001,S07,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-09-30T03:16:57,68.7,False,1,needs_revision,returned_for_revision,73.5,58.4,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261056-0001,S08,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-09-29T20:45:51,75.22,False,1,checked,completed,79.1,75.0,,0,5,https://github.com/Peak-romance/my-challenge,2216,1525
+sub-20261057-0001,S09,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-09-30T23:44:15,48.25,False,1,checked,completed,75.0,61.6,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,836
+sub-20261058-0001,S10,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T21:11:13,2.8,False,1,checked,completed,74.2,65.5,,0,5,https://github.com/Peak-romance/my-challenge,1111,1016
+sub-20261059-0001,S11,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T17:00:07,6.98,False,1,checked,completed,93.4,89.3,README,1,5,https://github.com/Peak-romance/my-challenge,1982,1250
+sub-20261060-0001,S12,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-01T13:48:57,34.17,False,1,checked,completed,80.5,73.1,,0,5,https://github.com/Peak-romance/my-challenge,2779,1333
+sub-20261061-0001,S13,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T22:05:12,1.9,False,1,checked,completed,88.9,84.9,,0,5,https://github.com/Peak-romance/my-challenge,1986,1339
+sub-20261062-0001,S14,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-03T20:31:09,-20.54,True,1,needs_revision,returned_for_revision,64.1,52.6,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,227
+sub-20261063-0001,S15,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-03T21:03:05,-21.07,True,1,needs_revision,returned_for_revision,57.1,50.6,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,825
+sub-20261064-0002,S15,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-05T16:43:16,-64.74,True,2,checked,completed,74.3,74.4,,0,5,https://github.com/Peak-romance/my-challenge,971,321
+sub-20261065-0001,S16,一班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-09-30T12:55:05,59.07,False,1,needs_revision,returned_for_revision,67.4,45.0,AI日志|AAR|demo,3,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261066-0001,S17,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T22:11:21,1.79,False,1,checked,completed,81.3,78.8,,0,5,https://github.com/Peak-romance/my-challenge,1273,649
+sub-20261067-0001,S18,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T02:10:02,21.82,False,1,checked,completed,88.5,80.8,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1021
+sub-20261068-0001,S20,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-01T14:00:12,33.98,False,1,needs_revision,returned_for_revision,68.3,56.5,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1343
+sub-20261069-0002,S20,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-03T22:20:19,-22.36,True,2,checked,completed,83.5,71.8,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1068
+sub-20261070-0001,S22,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T19:38:28,4.34,False,1,needs_revision,returned_for_revision,63.5,57.9,,0,5,https://github.com/Peak-romance/my-challenge,2236,858
+sub-20261071-0001,S24,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-09-27T21:45:38,122.22,False,1,checked,completed,76.6,67.7,AAR,1,5,https://github.com/Peak-romance/my-challenge,1239,0
+sub-20261072-0001,S25,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T18:56:24,5.04,False,1,checked,completed,71.7,72.8,,0,5,https://github.com/Peak-romance/my-challenge,1685,1091
+sub-20261073-0001,S26,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T16:22:39,7.61,False,1,checked,completed,88.3,86.4,,0,5,https://github.com/Peak-romance/my-challenge,2150,1930
+sub-20261074-0001,S27,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T20:16:32,3.71,False,1,checked,completed,79.4,73.5,demo,1,5,https://github.com/Peak-romance/my-challenge,1219,1201
+sub-20261075-0001,S28,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-09-30T23:13:06,48.76,False,1,checked,completed,74.9,66.8,AAR,1,5,https://github.com/Peak-romance/my-challenge,1798,0
+sub-20261076-0001,S29,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T21:48:17,2.18,False,1,checked,completed,83.7,75.0,,0,5,https://github.com/Peak-romance/my-challenge,1247,1052
+sub-20261077-0001,S30,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-03T22:29:38,-22.51,True,1,needs_revision,returned_for_revision,59.6,56.0,,0,5,https://github.com/Peak-romance/my-challenge,1213,1445
+sub-20261078-0001,S31,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-03T21:27:15,-21.47,True,1,needs_revision,returned_for_revision,82.2,68.6,AAR|demo,2,5,https://github.com/Peak-romance/my-challenge,1192,0
+sub-20261079-0001,S32,二班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T14:16:02,9.72,False,1,checked,completed,85.9,79.2,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,954
+sub-20261080-0001,S33,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-09-28T07:00:50,112.97,False,1,checked,completed,73.7,66.1,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1282
+sub-20261081-0001,S34,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T19:33:37,4.42,False,1,needs_revision,returned_for_revision,65.3,54.0,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261082-0002,S34,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-03T23:20:34,-23.36,True,2,checked,completed,76.1,71.9,,0,5,https://github.com/Peak-romance/my-challenge,843,360
+sub-20261083-0001,S35,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T20:56:03,3.05,False,1,checked,completed,70.4,60.8,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1607
+sub-20261084-0001,S36,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T21:12:18,2.78,False,1,needs_revision,returned_for_revision,77.1,71.6,README|demo,2,5,https://github.com/Peak-romance/my-challenge,1124,1289
+sub-20261085-0002,S36,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-04T05:18:57,-29.33,True,2,checked,completed,87.9,74.2,demo,1,5,https://github.com/Peak-romance/my-challenge,2409,1506
+sub-20261086-0001,S37,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T15:37:32,8.36,False,1,checked,completed,69.7,62.4,AAR,1,5,https://github.com/Peak-romance/my-challenge,776,0
+sub-20261087-0001,S38,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-01T03:26:35,44.54,False,1,checked,completed,79.3,75.6,README,1,5,https://github.com/Peak-romance/my-challenge,2094,1444
+sub-20261088-0001,S39,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T20:24:02,3.58,False,1,needs_revision,returned_for_revision,77.3,63.3,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261089-0002,S39,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-03T03:53:04,-3.9,True,2,checked,completed,91.8,92.6,,0,5,https://github.com/Peak-romance/my-challenge,670,1111
+sub-20261090-0001,S40,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-01T13:45:53,34.22,False,1,checked,completed,82.8,78.7,,0,5,https://github.com/Peak-romance/my-challenge,1922,1683
+sub-20261091-0001,S41,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-01T05:48:02,42.18,False,1,checked,completed,68.2,62.0,README,1,5,https://github.com/Peak-romance/my-challenge,1024,993
+sub-20261092-0001,S42,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-01T03:23:24,44.59,False,1,checked,completed,72.4,69.5,,0,5,https://github.com/Peak-romance/my-challenge,2100,1498
+sub-20261093-0001,S43,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T21:33:58,2.42,False,1,checked,completed,75.0,74.2,,0,5,https://github.com/Peak-romance/my-challenge,1038,1047
+sub-20261094-0001,S44,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-02T20:12:35,3.77,False,1,needs_revision,returned_for_revision,64.6,55.9,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,806
+sub-20261095-0002,S44,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-04T07:18:40,-31.33,True,2,checked,completed,78.6,71.3,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,162
+sub-20261096-0001,S45,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-03T03:25:32,-3.44,True,1,checked,completed,73.9,63.8,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,38
+sub-20261097-0001,S46,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-01T01:14:20,46.74,False,1,checked,completed,80.7,73.0,,0,5,https://github.com/Peak-romance/my-challenge,1164,1718
+sub-20261098-0001,S47,三班,ch-02,C3C,跨组联合成果与联调,2026-10-02T23:59:00,2026-10-01T05:21:25,42.63,False,1,checked,completed,72.8,68.1,AAR,1,5,https://github.com/Peak-romance/my-challenge,2328,0
+sub-20261099-0001,S01,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-07T21:00:07,122.98,False,1,checked,completed,93.0,85.2,AAR,1,4,https://github.com/Peak-romance/my-challenge,1817,0
+sub-20261100-0001,S02,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T09:35:58,14.38,False,1,checked,completed,78.5,77.1,,0,4,https://github.com/Peak-romance/my-challenge,1371,1756
+sub-20261101-0001,S03,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T22:31:31,1.46,False,1,checked,completed,79.2,73.7,,0,4,https://github.com/Peak-romance/my-challenge,945,272
+sub-20261102-0001,S04,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-09T06:59:38,88.99,False,1,checked,completed,98,96.9,,0,4,https://github.com/Peak-romance/my-challenge,616,1310
+sub-20261103-0001,S05,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-13T19:35:57,-19.62,True,1,checked,completed,69.6,71.4,,0,4,https://github.com/Peak-romance/my-challenge,0,504
+sub-20261104-0001,S06,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-13T13:53:09,-13.9,True,1,needs_revision,returned_for_revision,53.2,41.2,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,305
+sub-20261105-0002,S06,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-15T03:08:02,-51.15,True,2,checked,completed,66.7,67.6,,0,4,https://github.com/Peak-romance/my-challenge,739,1008
+sub-20261106-0001,S07,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-10T00:21:45,71.62,False,1,checked,completed,81.6,78.0,,0,4,https://github.com/Peak-romance/my-challenge,2584,1381
+sub-20261107-0001,S08,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-07T06:34:20,137.41,False,1,checked,completed,78.7,74.6,,0,4,https://github.com/Peak-romance/my-challenge,1620,1366
+sub-20261108-0001,S09,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-10T10:51:40,61.12,False,1,needs_revision,returned_for_revision,75.0,60.6,AI日志|AAR,2,4,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261109-0002,S09,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T19:53:02,4.1,False,2,checked,completed,90.3,86.8,,0,4,https://github.com/Peak-romance/my-challenge,2891,2183
+sub-20261110-0001,S10,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-09T18:13:26,77.76,False,1,checked,completed,78.9,74.9,,0,4,https://github.com/Peak-romance/my-challenge,1289,1577
+sub-20261111-0001,S11,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T18:32:17,5.45,False,1,checked,completed,92.9,92.1,,0,4,https://github.com/Peak-romance/my-challenge,1692,1116
+sub-20261112-0001,S12,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-07T12:59:01,131.0,False,1,checked,completed,78.6,75.8,,0,4,https://github.com/Peak-romance/my-challenge,1472,1102
+sub-20261113-0001,S13,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-07T22:07:07,121.86,False,1,checked,completed,90.7,88.8,,0,4,https://github.com/Peak-romance/my-challenge,1843,1109
+sub-20261114-0001,S14,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-13T09:08:53,-9.16,True,1,needs_revision,returned_for_revision,71.0,56.5,AI日志|AAR,2,4,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261115-0001,S15,一班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T16:24:00,7.58,False,1,checked,completed,80.9,76.8,,0,4,https://github.com/Peak-romance/my-challenge,2000,1143
+sub-20261116-0001,S17,二班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-10T05:10:41,66.81,False,1,checked,completed,86.7,77.6,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,798
+sub-20261117-0001,S18,二班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T21:42:10,2.28,False,1,checked,completed,90.6,79.6,README,1,4,https://github.com/Peak-romance/my-challenge,1268,799
+sub-20261118-0001,S19,二班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-11T07:17:48,40.69,False,1,checked,completed,85.8,71.7,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,329
+sub-20261119-0001,S21,二班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T21:02:24,2.94,False,1,needs_revision,returned_for_revision,66.2,59.6,AAR,1,4,https://github.com/Peak-romance/my-challenge,1109,0
+sub-20261120-0002,S21,二班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-14T19:18:36,-43.33,True,2,checked,completed,78.0,74.5,,0,4,https://github.com/Peak-romance/my-challenge,289,759
+sub-20261121-0001,S22,二班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-14T04:48:32,-28.83,True,1,needs_revision,returned_for_revision,62.8,55.9,,0,4,https://github.com/Peak-romance/my-challenge,1121,0
+sub-20261122-0001,S23,二班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T17:11:33,6.79,False,1,checked,completed,72.7,63.6,,0,4,https://github.com/Peak-romance/my-challenge,545,869
+sub-20261123-0001,S27,二班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T21:59:09,2.0,False,1,checked,completed,77.7,67.6,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,803
+sub-20261124-0001,S28,二班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T20:53:45,3.09,False,1,checked,completed,68.2,64.5,,0,4,https://github.com/Peak-romance/my-challenge,1863,827
+sub-20261125-0001,S29,二班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T22:18:29,1.68,False,1,checked,completed,94.3,86.3,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1228
+sub-20261126-0001,S31,二班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-08T21:56:04,98.05,False,1,checked,completed,86.6,78.4,AAR,1,4,https://github.com/Peak-romance/my-challenge,1488,0
+sub-20261127-0001,S32,二班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T23:05:34,0.89,False,1,checked,completed,74.7,72.5,,0,4,https://github.com/Peak-romance/my-challenge,1282,876
+sub-20261128-0001,S33,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-10T14:56:00,57.05,False,1,checked,completed,81.2,78.6,,0,4,https://github.com/Peak-romance/my-challenge,2278,1824
+sub-20261129-0001,S34,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T21:23:07,2.6,False,1,checked,completed,71.1,63.6,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1644
+sub-20261130-0001,S35,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T20:34:49,3.4,False,1,checked,completed,75.0,72.3,,0,4,https://github.com/Peak-romance/my-challenge,3072,1025
+sub-20261131-0001,S36,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T22:28:11,1.51,False,1,checked,completed,80.8,69.6,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1246
+sub-20261132-0001,S38,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T10:16:15,13.71,False,1,checked,completed,79.9,72.2,AAR,1,4,https://github.com/Peak-romance/my-challenge,1996,0
+sub-20261133-0001,S39,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T12:40:40,11.31,False,1,checked,completed,89.2,69.6,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1230
+sub-20261134-0001,S40,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-08T09:08:20,110.84,False,1,checked,completed,78.2,65.8,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,714
+sub-20261135-0001,S41,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T20:03:54,3.92,False,1,checked,completed,69.1,65.1,,0,4,https://github.com/Peak-romance/my-challenge,673,1789
+sub-20261136-0001,S42,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-08T19:53:06,100.1,False,1,checked,completed,79.1,72.8,,0,4,https://github.com/Peak-romance/my-challenge,3072,1360
+sub-20261137-0001,S43,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-13T11:04:57,-11.1,True,1,checked,completed,69.0,70.8,,0,4,https://github.com/Peak-romance/my-challenge,574,1024
+sub-20261138-0001,S44,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-08T08:37:15,111.36,False,1,checked,completed,74.5,66.7,,0,4,https://github.com/Peak-romance/my-challenge,2205,1232
+sub-20261139-0001,S45,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T18:56:49,5.04,False,1,checked,completed,82.6,74.7,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,707
+sub-20261140-0001,S46,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-12T20:18:02,3.68,False,1,checked,completed,87.5,79.5,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,715
+sub-20261141-0001,S47,三班,ch-03,C5,Git 协作与分支纪律,2026-10-12T23:59:00,2026-10-08T10:20:30,109.64,False,1,checked,completed,75.7,69.0,AAR,1,4,https://github.com/Peak-romance/my-challenge,2556,0
+sub-20261142-0001,S01,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-21T09:50:16,38.15,False,1,checked,completed,98,90.0,,0,4,https://github.com/Peak-romance/my-challenge,2287,1634
+sub-20261143-0001,S02,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-19T20:10:59,75.8,False,1,checked,completed,94.8,88.0,AAR,1,4,https://github.com/Peak-romance/my-challenge,1526,0
+sub-20261144-0001,S04,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-18T07:42:07,112.28,False,1,checked,completed,98,89.4,AAR,1,4,https://github.com/Peak-romance/my-challenge,1293,0
+sub-20261145-0001,S05,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T17:49:59,6.15,False,1,checked,completed,74.5,68.2,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1064
+sub-20261146-0001,S07,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-21T02:58:18,45.01,False,1,checked,completed,81.9,76.7,,0,4,https://github.com/Peak-romance/my-challenge,855,1261
+sub-20261147-0001,S08,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-20T21:54:57,50.07,False,1,checked,completed,72.1,63.2,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1210
+sub-20261148-0001,S09,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T18:24:54,5.57,False,1,checked,completed,77.3,70.9,,0,4,https://github.com/Peak-romance/my-challenge,1099,1067
+sub-20261149-0001,S10,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-23T10:19:38,-10.34,True,1,needs_revision,returned_for_revision,67.5,59.3,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,500
+sub-20261150-0002,S10,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-25T10:11:12,-58.2,True,2,checked,completed,84.0,82.2,,0,4,https://github.com/Peak-romance/my-challenge,586,0
+sub-20261151-0001,S11,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T21:51:00,2.13,False,1,checked,completed,84.8,76.7,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1215
+sub-20261152-0001,S12,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-18T08:00:06,111.98,False,1,checked,completed,85.6,80.7,,0,4,https://github.com/Peak-romance/my-challenge,698,1234
+sub-20261153-0001,S13,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-18T00:50:56,119.13,False,1,checked,completed,89.9,88.6,,0,4,https://github.com/Peak-romance/my-challenge,2119,1918
+sub-20261154-0001,S14,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T22:37:24,1.36,False,1,checked,completed,75.6,70.4,README,1,4,https://github.com/Peak-romance/my-challenge,1067,325
+sub-20261155-0001,S15,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T20:46:33,3.21,False,1,checked,completed,69.0,64.8,,0,4,https://github.com/Peak-romance/my-challenge,1762,920
+sub-20261156-0001,S16,一班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T05:15:42,18.72,False,1,needs_revision,returned_for_revision,76.0,67.6,README|AAR,2,4,https://github.com/Peak-romance/my-challenge,2448,0
+sub-20261157-0001,S17,二班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-19T02:47:13,93.2,False,1,checked,completed,92.8,89.6,,0,4,https://github.com/Peak-romance/my-challenge,1925,1059
+sub-20261158-0001,S18,二班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T19:06:47,4.87,False,1,checked,completed,98,92.7,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1418
+sub-20261159-0001,S21,二班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-18T10:36:03,109.38,False,1,checked,completed,76.9,74.2,,0,4,https://github.com/Peak-romance/my-challenge,1426,1918
+sub-20261160-0001,S22,二班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-20T06:00:04,65.98,False,1,checked,completed,74.8,68.7,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1940
+sub-20261161-0001,S23,二班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T17:49:19,6.16,False,1,checked,completed,81.3,81.9,,0,4,https://github.com/Peak-romance/my-challenge,1123,1019
+sub-20261162-0001,S24,二班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T22:11:20,1.79,False,1,checked,completed,82.0,80.4,,0,4,https://github.com/Peak-romance/my-challenge,895,1059
+sub-20261163-0001,S25,二班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T18:34:17,5.41,False,1,checked,completed,70.9,62.5,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1161
+sub-20261164-0001,S26,二班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T20:24:32,3.57,False,1,checked,completed,82.1,76.5,,0,4,https://github.com/Peak-romance/my-challenge,791,1190
+sub-20261165-0001,S28,二班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T18:09:23,5.83,False,1,needs_revision,returned_for_revision,67.6,56.4,AAR,1,4,https://github.com/Peak-romance/my-challenge,2083,0
+sub-20261166-0001,S29,二班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-20T18:32:01,53.45,False,1,needs_revision,returned_for_revision,90.6,72.3,AI日志|AAR,2,4,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261167-0001,S30,二班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T21:06:53,2.87,False,1,needs_revision,returned_for_revision,62.5,56.8,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,573
+sub-20261168-0001,S31,二班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-23T04:16:15,-4.29,True,1,checked,completed,84.9,83.9,,0,4,https://github.com/Peak-romance/my-challenge,1180,969
+sub-20261169-0001,S32,二班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-18T02:43:14,117.26,False,1,checked,completed,86.0,85.0,,0,4,https://github.com/Peak-romance/my-challenge,2170,1038
+sub-20261170-0001,S33,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-20T13:45:53,58.22,False,1,checked,completed,79.9,68.4,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,736
+sub-20261171-0001,S34,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-17T02:33:02,141.43,False,1,checked,completed,72.6,60.3,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1626
+sub-20261172-0001,S35,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-18T09:58:06,110.01,False,1,checked,completed,77.6,74.2,,0,4,https://github.com/Peak-romance/my-challenge,1660,1655
+sub-20261173-0001,S36,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-23T22:51:09,-22.87,True,1,checked,completed,72.9,68.9,,0,4,https://github.com/Peak-romance/my-challenge,1313,1703
+sub-20261174-0001,S37,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-23T11:56:31,-11.96,True,1,needs_revision,returned_for_revision,64.7,55.5,AI日志|AAR,2,4,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261175-0001,S38,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T14:06:44,9.87,False,1,needs_revision,returned_for_revision,81.7,71.2,AI日志|AAR,2,4,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261176-0002,S38,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-23T23:47:20,-23.81,True,2,needs_revision,returned_for_revision,93.0,85.4,AI日志|AAR,2,4,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261177-0001,S39,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-17T04:39:25,139.33,False,1,checked,completed,94.7,92.8,,0,4,https://github.com/Peak-romance/my-challenge,1835,1524
+sub-20261178-0001,S40,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T16:13:09,7.76,False,1,checked,completed,76.6,74.0,AAR,1,4,https://github.com/Peak-romance/my-challenge,1524,0
+sub-20261179-0001,S41,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T06:43:44,17.25,False,1,needs_revision,returned_for_revision,78.3,56.5,README|AI日志|AAR,3,4,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261180-0002,S41,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T16:21:07,7.63,False,2,checked,completed,84.6,71.6,AAR,1,4,https://github.com/Peak-romance/my-challenge,620,0
+sub-20261181-0001,S42,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-18T04:06:06,115.88,False,1,needs_revision,returned_for_revision,80.9,68.1,README|AI日志,2,4,https://github.com/Peak-romance/my-challenge,0,1051
+sub-20261182-0001,S43,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T22:40:08,1.31,False,1,needs_revision,returned_for_revision,71.1,53.2,README|AAR,2,4,https://github.com/Peak-romance/my-challenge,515,0
+sub-20261183-0001,S44,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-19T13:21:41,82.62,False,1,checked,completed,70.7,68.6,,0,4,https://github.com/Peak-romance/my-challenge,1422,1059
+sub-20261184-0001,S45,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T14:47:48,9.19,False,1,checked,completed,85.9,81.7,,0,4,https://github.com/Peak-romance/my-challenge,1450,1118
+sub-20261185-0001,S46,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-22T20:08:53,3.84,False,1,checked,completed,90.6,89.5,,0,4,https://github.com/Peak-romance/my-challenge,810,856
+sub-20261186-0001,S47,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-20T09:18:49,62.67,False,1,checked,completed,85.0,83.5,README,1,4,https://github.com/Peak-romance/my-challenge,2125,949
+sub-20261187-0001,S48,三班,ch-04,C5A,GitHub 入门与仓库理解,2026-10-22T23:59:00,2026-10-18T05:28:06,114.51,False,1,checked,completed,72.8,70.9,,0,4,https://github.com/Peak-romance/my-challenge,2310,1911
+sub-20261188-0001,S01,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-01T12:33:32,35.42,False,1,checked,completed,84.6,80.2,,0,5,https://github.com/Peak-romance/my-challenge,1560,1661
+sub-20261189-0001,S02,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-10-29T19:13:16,100.76,False,1,checked,completed,86.0,81.7,,0,5,https://github.com/Peak-romance/my-challenge,2167,1194
+sub-20261190-0001,S04,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-10-28T09:33:12,134.43,False,1,checked,completed,85.8,86.8,,0,5,https://github.com/Peak-romance/my-challenge,1096,1144
+sub-20261191-0001,S06,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T22:56:11,1.05,False,1,needs_revision,returned_for_revision,60.3,53.1,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1411
+sub-20261192-0002,S06,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-03T23:14:39,-23.26,True,2,needs_revision,returned_for_revision,67.4,59.0,,0,5,https://github.com/Peak-romance/my-challenge,789,862
+sub-20261193-0001,S07,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T19:42:48,4.27,False,1,checked,completed,74.6,68.7,,0,5,https://github.com/Peak-romance/my-challenge,1357,1367
+sub-20261194-0001,S08,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-10-30T03:45:50,92.22,False,1,checked,completed,74.8,73.5,,0,5,https://github.com/Peak-romance/my-challenge,1532,1356
+sub-20261195-0001,S10,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T17:50:51,6.14,False,1,needs_revision,returned_for_revision,78.0,71.4,README|AAR,2,5,https://github.com/Peak-romance/my-challenge,1869,0
+sub-20261196-0002,S10,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-05T04:23:04,-52.4,True,2,checked,completed,90.4,87.4,,0,5,https://github.com/Peak-romance/my-challenge,561,946
+sub-20261197-0001,S11,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T22:21:47,1.62,False,1,checked,completed,79.5,75.2,,0,5,https://github.com/Peak-romance/my-challenge,715,987
+sub-20261198-0001,S12,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-10-29T02:25:47,117.55,False,1,checked,completed,88.7,86.7,,0,5,https://github.com/Peak-romance/my-challenge,2055,987
+sub-20261199-0001,S14,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T21:36:59,2.37,False,1,needs_revision,returned_for_revision,62.8,58.9,,0,5,https://github.com/Peak-romance/my-challenge,562,732
+sub-20261200-0002,S14,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-05T16:32:27,-64.56,True,2,checked,completed,74.1,73.1,,0,5,https://github.com/Peak-romance/my-challenge,1556,373
+sub-20261201-0001,S15,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T19:17:19,4.69,False,1,checked,completed,68.4,65.1,,0,5,https://github.com/Peak-romance/my-challenge,1990,1410
+sub-20261202-0001,S16,一班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-01T06:28:18,41.51,False,1,needs_revision,returned_for_revision,65.3,53.0,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261203-0001,S17,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T17:36:52,6.37,False,1,checked,completed,81.2,75.1,AAR,1,5,https://github.com/Peak-romance/my-challenge,1089,0
+sub-20261204-0001,S18,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-10-30T17:43:46,78.25,False,1,checked,completed,97.8,97.3,,0,5,https://github.com/Peak-romance/my-challenge,2431,1272
+sub-20261205-0001,S19,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-04T03:36:50,-27.63,True,1,checked,completed,71.0,62.2,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,106
+sub-20261206-0001,S20,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-10-31T06:55:38,65.06,False,1,checked,completed,75.0,73.5,,0,5,https://github.com/Peak-romance/my-challenge,1755,1041
+sub-20261207-0001,S21,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T21:23:11,2.6,False,1,needs_revision,returned_for_revision,68.1,57.4,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261208-0002,S21,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-04T19:23:41,-43.41,True,2,checked,completed,83.4,81.1,,0,5,https://github.com/Peak-romance/my-challenge,1871,836
+sub-20261209-0001,S23,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-04T05:45:36,-29.78,True,1,needs_revision,returned_for_revision,63.3,56.6,demo,1,5,https://github.com/Peak-romance/my-challenge,876,1003
+sub-20261210-0002,S23,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-04T18:27:54,-42.48,True,2,checked,completed,78.8,68.5,demo,1,5,https://github.com/Peak-romance/my-challenge,91,735
+sub-20261211-0001,S24,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T23:08:35,0.84,False,1,needs_revision,returned_for_revision,74.1,57.1,AI日志|demo,2,5,https://github.com/Peak-romance/my-challenge,0,79
+sub-20261212-0002,S24,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-05T08:54:36,-56.93,True,2,checked,completed,89.3,79.7,demo,1,5,https://github.com/Peak-romance/my-challenge,1443,181
+sub-20261213-0001,S25,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-10-30T00:28:06,95.51,False,1,checked,completed,73.8,68.9,,0,5,https://github.com/Peak-romance/my-challenge,1482,1618
+sub-20261214-0001,S26,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T11:42:10,12.28,False,1,needs_revision,returned_for_revision,74.8,59.8,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261215-0002,S26,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-04T18:59:05,-43.0,True,2,checked,completed,84.5,75.7,AAR,1,5,https://github.com/Peak-romance/my-challenge,1269,0
+sub-20261216-0001,S27,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T14:00:23,9.98,False,1,needs_revision,returned_for_revision,76.8,61.4,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261217-0002,S27,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T21:29:29,2.49,False,2,needs_revision,returned_for_revision,89.6,74.5,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261218-0001,S28,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-10-31T23:17:27,48.69,False,1,checked,completed,79.6,76.4,,0,5,https://github.com/Peak-romance/my-challenge,1205,1176
+sub-20261219-0001,S29,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-10-30T01:36:32,94.37,False,1,checked,completed,95.4,95.7,,0,5,https://github.com/Peak-romance/my-challenge,2187,1616
+sub-20261220-0001,S30,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T21:36:26,2.38,False,1,checked,completed,69.1,62.9,README,1,5,https://github.com/Peak-romance/my-challenge,1942,1367
+sub-20261221-0001,S32,二班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-03T23:57:04,-23.97,True,1,needs_revision,returned_for_revision,77.3,65.1,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261222-0001,S34,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T15:00:28,8.98,False,1,checked,completed,67.7,67.3,,0,5,https://github.com/Peak-romance/my-challenge,1515,1309
+sub-20261223-0001,S35,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T11:06:21,12.88,False,1,needs_revision,returned_for_revision,66.6,53.2,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261224-0001,S36,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-04T03:39:52,-27.68,True,1,needs_revision,returned_for_revision,60.1,42.3,AI日志|demo,2,5,https://github.com/Peak-romance/my-challenge,0,1432
+sub-20261225-0002,S36,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-06T00:34:13,-72.59,True,2,checked,completed,72.4,70.4,,0,5,https://github.com/Peak-romance/my-challenge,560,34
+sub-20261226-0001,S37,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-10-31T00:32:43,71.44,False,1,checked,completed,72.8,64.6,,0,5,https://github.com/Peak-romance/my-challenge,1309,645
+sub-20261227-0001,S39,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T23:04:29,0.91,False,1,needs_revision,returned_for_revision,79.7,69.4,README|demo,2,5,https://github.com/Peak-romance/my-challenge,1680,1097
+sub-20261228-0002,S39,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-04T13:40:20,-37.69,True,2,checked,completed,96.8,90.2,README,1,5,https://github.com/Peak-romance/my-challenge,343,1490
+sub-20261229-0001,S40,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-10-30T17:33:40,78.42,False,1,needs_revision,returned_for_revision,84.9,68.6,README|AI日志,2,5,https://github.com/Peak-romance/my-challenge,0,1989
+sub-20261230-0001,S42,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-10-29T15:55:33,104.06,False,1,needs_revision,returned_for_revision,71.5,62.9,README|AAR,2,5,https://github.com/Peak-romance/my-challenge,1887,0
+sub-20261231-0001,S43,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-03T01:32:37,-1.56,True,1,needs_revision,returned_for_revision,75.6,61.0,README|AI日志,2,5,https://github.com/Peak-romance/my-challenge,0,1125
+sub-20261232-0002,S43,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-04T21:01:33,-45.04,True,2,checked,completed,87.7,79.7,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1716
+sub-20261233-0001,S45,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-03T06:36:25,-6.62,True,1,checked,completed,80.9,77.4,,0,5,https://github.com/Peak-romance/my-challenge,797,508
+sub-20261234-0001,S46,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-02T08:32:14,15.45,False,1,needs_revision,returned_for_revision,81.5,70.6,AAR|demo,2,5,https://github.com/Peak-romance/my-challenge,1313,0
+sub-20261235-0002,S46,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-05T06:14:46,-54.26,True,2,checked,completed,89.7,84.9,AAR,1,5,https://github.com/Peak-romance/my-challenge,1420,0
+sub-20261236-0001,S48,三班,ch-05,C6,真实可运行的 Web 应用,2026-11-02T23:59:00,2026-11-01T09:16:26,38.71,False,1,checked,completed,64.9,61.6,,0,5,https://github.com/Peak-romance/my-challenge,1496,1361
+sub-20261237-0001,S01,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-11T10:05:31,-10.11,True,1,needs_revision,returned_for_revision,77.6,56.4,AI日志|AAR|demo,3,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261238-0001,S02,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-07T03:15:36,92.72,False,1,checked,completed,80.5,73.3,,0,5,https://github.com/Peak-romance/my-challenge,1196,1128
+sub-20261239-0001,S03,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-10T22:35:55,1.38,False,1,checked,completed,76.8,66.2,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1078
+sub-20261240-0001,S05,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-10T19:12:01,4.78,False,1,needs_revision,returned_for_revision,69.0,58.3,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,759
+sub-20261241-0002,S05,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-11T13:56:21,-13.96,True,2,checked,completed,76.1,71.6,,0,5,https://github.com/Peak-romance/my-challenge,1627,845
+sub-20261242-0001,S06,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-10T19:08:56,4.83,False,1,checked,completed,69.4,62.4,README,1,5,https://github.com/Peak-romance/my-challenge,2218,2202
+sub-20261243-0001,S07,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-06T20:08:17,99.85,False,1,needs_revision,returned_for_revision,81.6,66.3,AI日志|demo,2,5,https://github.com/Peak-romance/my-challenge,0,659
+sub-20261244-0001,S08,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-08T19:15:33,52.72,False,1,checked,completed,74.4,67.4,README,1,5,https://github.com/Peak-romance/my-challenge,1911,1330
+sub-20261245-0001,S09,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-10T22:31:10,1.46,False,1,needs_revision,returned_for_revision,66.4,53.8,AAR,1,5,https://github.com/Peak-romance/my-challenge,1585,0
+sub-20261246-0001,S10,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-06T23:24:01,96.58,False,1,checked,completed,79.0,72.9,,0,5,https://github.com/Peak-romance/my-challenge,1143,903
+sub-20261247-0001,S11,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-06T16:14:51,103.74,False,1,checked,completed,87.5,76.6,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,970
+sub-20261248-0001,S12,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-05T14:02:03,129.95,False,1,checked,completed,84.8,75.0,,0,5,https://github.com/Peak-romance/my-challenge,2352,1409
+sub-20261249-0001,S13,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-08T03:00:16,68.98,False,1,checked,completed,98,96.2,,0,5,https://github.com/Peak-romance/my-challenge,1252,1955
+sub-20261250-0001,S14,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-09T10:54:10,37.08,False,1,checked,completed,74.2,65.9,AAR,1,5,https://github.com/Peak-romance/my-challenge,1500,0
+sub-20261251-0001,S15,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-05T22:52:16,121.11,False,1,checked,completed,87.3,81.2,,0,5,https://github.com/Peak-romance/my-challenge,2819,1306
+sub-20261252-0001,S16,一班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-08T20:49:09,51.16,False,1,checked,completed,68.4,63.3,,0,5,https://github.com/Peak-romance/my-challenge,2051,1451
+sub-20261253-0001,S17,二班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-10T13:19:12,10.66,False,1,checked,completed,82.7,75.8,,0,5,https://github.com/Peak-romance/my-challenge,1376,1407
+sub-20261254-0001,S19,二班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-07T12:19:56,83.65,False,1,checked,completed,84.8,84.0,,0,5,https://github.com/Peak-romance/my-challenge,1907,1735
+sub-20261255-0001,S20,二班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-10T21:18:31,2.67,False,1,checked,completed,77.1,72.2,,0,5,https://github.com/Peak-romance/my-challenge,874,735
+sub-20261256-0001,S21,二班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-08T07:20:34,64.64,False,1,checked,completed,75.1,65.3,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1673
+sub-20261257-0001,S24,二班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-10T21:47:38,2.19,False,1,checked,completed,71.6,63.6,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1382
+sub-20261258-0001,S25,二班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-05T01:15:38,142.72,False,1,checked,completed,77.9,66.8,README,1,5,https://github.com/Peak-romance/my-challenge,1628,1021
+sub-20261259-0001,S26,二班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-11T20:19:14,-20.34,True,1,checked,completed,72.8,61.8,demo,1,5,https://github.com/Peak-romance/my-challenge,1534,591
+sub-20261260-0001,S27,二班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-10T17:04:55,6.9,False,1,checked,completed,79.1,76.3,,0,5,https://github.com/Peak-romance/my-challenge,1688,1531
+sub-20261261-0001,S28,二班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-11T19:46:06,-19.79,True,1,needs_revision,returned_for_revision,52.6,40.5,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,808
+sub-20261262-0002,S28,二班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-14T14:52:13,-86.89,True,2,needs_revision,returned_for_revision,68.5,54.1,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,489
+sub-20261263-0001,S29,二班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-07T06:36:01,89.38,False,1,checked,completed,92.9,81.2,demo,1,5,https://github.com/Peak-romance/my-challenge,2635,1234
+sub-20261264-0001,S31,二班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-06T11:55:13,108.06,False,1,checked,completed,91.4,90.8,,0,5,https://github.com/Peak-romance/my-challenge,1829,1179
+sub-20261265-0001,S32,二班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-10T12:09:29,11.83,False,1,checked,completed,76.3,71.9,,0,5,https://github.com/Peak-romance/my-challenge,602,809
+sub-20261266-0001,S33,三班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-08T02:16:18,69.71,False,1,needs_revision,returned_for_revision,74.8,58.0,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1910
+sub-20261267-0002,S33,三班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-09T15:57:58,32.02,False,2,checked,completed,81.6,71.8,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,732
+sub-20261268-0001,S35,三班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-07T08:15:44,87.72,False,1,checked,completed,70.5,64.2,,0,5,https://github.com/Peak-romance/my-challenge,2168,1870
+sub-20261269-0001,S36,三班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-10T21:29:00,2.5,False,1,checked,completed,76.5,73.4,,0,5,https://github.com/Peak-romance/my-challenge,1391,636
+sub-20261270-0001,S38,三班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-10T22:04:21,1.91,False,1,checked,completed,75.8,74.8,,0,5,https://github.com/Peak-romance/my-challenge,1618,1009
+sub-20261271-0001,S39,三班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-11T02:22:57,-2.4,True,1,needs_revision,returned_for_revision,69.7,59.3,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261272-0001,S40,三班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-07T20:03:37,75.92,False,1,checked,completed,85.5,83.8,,0,5,https://github.com/Peak-romance/my-challenge,1479,1218
+sub-20261273-0001,S43,三班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-06T12:44:00,107.25,False,1,checked,completed,79.4,67.7,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1662
+sub-20261274-0001,S44,三班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-07T05:08:18,90.84,False,1,checked,completed,72.6,70.2,,0,5,https://github.com/Peak-romance/my-challenge,486,668
+sub-20261275-0001,S46,三班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-09T23:58:09,24.01,False,1,checked,completed,91.9,91.9,,0,5,https://github.com/Peak-romance/my-challenge,796,1302
+sub-20261276-0001,S47,三班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-08T07:48:08,64.18,False,1,checked,completed,68.1,65.0,,0,5,https://github.com/Peak-romance/my-challenge,2003,1065
+sub-20261277-0001,S48,三班,ch-06,C7,多智能体协作流水线,2026-11-10T23:59:00,2026-11-07T07:00:46,88.97,False,1,checked,completed,71.0,64.6,README,1,5,https://github.com/Peak-romance/my-challenge,2043,1637
+sub-20261278-0001,S01,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-19T04:58:13,-28.99,True,1,needs_revision,returned_for_revision,80.8,63.7,AI日志|demo,2,4,https://github.com/Peak-romance/my-challenge,0,517
+sub-20261279-0002,S01,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-20T03:14:45,-51.26,True,2,checked,completed,91.5,84.0,demo,1,4,https://github.com/Peak-romance/my-challenge,991,1059
+sub-20261280-0001,S02,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-17T22:03:20,1.93,False,1,checked,completed,82.8,75.4,,0,4,https://github.com/Peak-romance/my-challenge,1212,1522
+sub-20261281-0001,S03,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-17T19:17:21,4.69,False,1,checked,completed,82.1,79.9,,0,4,https://github.com/Peak-romance/my-challenge,1141,1424
+sub-20261282-0001,S05,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-17T22:41:47,1.29,False,1,checked,completed,78.5,72.7,,0,4,https://github.com/Peak-romance/my-challenge,985,1478
+sub-20261283-0001,S06,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-17T14:53:26,9.09,False,1,needs_revision,returned_for_revision,59.8,56.7,,0,4,https://github.com/Peak-romance/my-challenge,1223,1386
+sub-20261284-0001,S07,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-15T03:03:03,68.93,False,1,checked,completed,69.9,67.6,README,1,4,https://github.com/Peak-romance/my-challenge,1382,1147
+sub-20261285-0001,S09,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-17T22:43:44,1.25,False,1,checked,completed,69.1,65.4,AAR,1,4,https://github.com/Peak-romance/my-challenge,1146,0
+sub-20261286-0001,S11,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-17T19:54:16,4.08,False,1,checked,completed,83.5,78.5,,0,4,https://github.com/Peak-romance/my-challenge,1980,675
+sub-20261287-0001,S12,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-12T19:25:40,124.56,False,1,checked,completed,81.9,79.5,,0,4,https://github.com/Peak-romance/my-challenge,1997,2048
+sub-20261288-0001,S13,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-13T01:42:06,118.28,False,1,checked,completed,90.2,82.3,,0,4,https://github.com/Peak-romance/my-challenge,1782,1627
+sub-20261289-0001,S14,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-17T20:29:41,3.49,False,1,needs_revision,returned_for_revision,64.2,54.3,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,643
+sub-20261290-0001,S15,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-14T20:28:53,75.5,False,1,checked,completed,85.3,76.5,demo,1,4,https://github.com/Peak-romance/my-challenge,2746,1234
+sub-20261291-0001,S16,一班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-15T10:46:02,61.22,False,1,checked,completed,76.9,77.1,,0,4,https://github.com/Peak-romance/my-challenge,2422,2086
+sub-20261292-0001,S17,二班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-17T18:38:24,5.34,False,1,checked,completed,87.2,83.5,,0,4,https://github.com/Peak-romance/my-challenge,1777,1061
+sub-20261293-0001,S19,二班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-17T18:11:01,5.8,False,1,checked,completed,86.4,79.2,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,691
+sub-20261294-0001,S21,二班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-17T18:30:19,5.48,False,1,needs_revision,returned_for_revision,65.2,55.7,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,296
+sub-20261295-0001,S22,二班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-13T05:32:34,114.44,False,1,checked,completed,80.2,70.4,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1612
+sub-20261296-0001,S23,二班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-18T20:59:43,-21.01,True,1,needs_revision,returned_for_revision,63.2,55.7,README,1,4,https://github.com/Peak-romance/my-challenge,1112,299
+sub-20261297-0001,S24,二班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-15T09:50:15,62.15,False,1,checked,completed,81.3,79.2,,0,4,https://github.com/Peak-romance/my-challenge,1337,1140
+sub-20261298-0001,S25,二班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-15T08:56:31,63.04,False,1,checked,completed,82.4,70.7,AAR,1,4,https://github.com/Peak-romance/my-challenge,2168,0
+sub-20261299-0001,S27,二班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-16T02:09:15,45.83,False,1,checked,completed,89.8,83.4,AAR,1,4,https://github.com/Peak-romance/my-challenge,1422,0
+sub-20261300-0001,S28,二班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-15T17:52:38,54.11,False,1,needs_revision,returned_for_revision,69.0,59.1,README,1,4,https://github.com/Peak-romance/my-challenge,1274,873
+sub-20261301-0001,S30,二班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-14T15:22:20,80.61,False,1,needs_revision,returned_for_revision,63.5,57.1,README,1,4,https://github.com/Peak-romance/my-challenge,1648,1754
+sub-20261302-0002,S30,二班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-17T04:59:04,19.0,False,2,checked,completed,69.9,67.2,,0,4,https://github.com/Peak-romance/my-challenge,1480,1107
+sub-20261303-0001,S31,二班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-18T12:56:23,-12.96,True,1,needs_revision,returned_for_revision,82.0,70.0,AI日志|demo,2,4,https://github.com/Peak-romance/my-challenge,0,659
+sub-20261304-0001,S32,二班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-15T23:25:18,48.56,False,1,checked,completed,89.6,87.3,,0,4,https://github.com/Peak-romance/my-challenge,1976,846
+sub-20261305-0001,S33,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-14T05:16:25,90.71,False,1,checked,completed,73.1,67.0,,0,4,https://github.com/Peak-romance/my-challenge,986,1842
+sub-20261306-0001,S34,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-15T03:43:59,68.25,False,1,checked,completed,73.6,66.6,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1424
+sub-20261307-0001,S35,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-15T11:58:29,60.01,False,1,needs_revision,returned_for_revision,69.5,54.6,AI日志|AAR,2,4,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261308-0002,S35,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-16T18:59:17,29.0,False,2,checked,completed,76.4,66.2,AAR,1,4,https://github.com/Peak-romance/my-challenge,1115,0
+sub-20261309-0001,S36,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-12T02:29:00,141.5,False,1,checked,completed,85.4,74.0,AI日志,1,4,https://github.com/Peak-romance/my-challenge,0,1371
+sub-20261310-0001,S37,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-12T05:42:56,138.27,False,1,checked,completed,75.9,73.7,,0,4,https://github.com/Peak-romance/my-challenge,1131,1572
+sub-20261311-0001,S38,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-19T05:09:22,-29.17,True,1,checked,completed,81.4,72.9,demo,1,4,https://github.com/Peak-romance/my-challenge,825,242
+sub-20261312-0001,S40,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-13T00:09:55,119.82,False,1,checked,completed,92.5,80.6,demo,1,4,https://github.com/Peak-romance/my-challenge,2358,758
+sub-20261313-0001,S42,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-16T10:56:59,37.03,False,1,checked,completed,73.1,71.4,,0,4,https://github.com/Peak-romance/my-challenge,1780,901
+sub-20261314-0001,S43,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-18T00:43:45,-0.75,True,1,needs_revision,returned_for_revision,64.9,58.7,,0,4,https://github.com/Peak-romance/my-challenge,785,1175
+sub-20261315-0002,S43,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-19T21:27:16,-45.47,True,2,checked,completed,78.3,80.0,,0,4,https://github.com/Peak-romance/my-challenge,929,604
+sub-20261316-0001,S44,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-14T04:16:23,91.71,False,1,checked,completed,70.4,65.3,,0,4,https://github.com/Peak-romance/my-challenge,1642,1454
+sub-20261317-0001,S45,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-17T22:53:03,1.1,False,1,checked,completed,83.5,76.1,demo,1,4,https://github.com/Peak-romance/my-challenge,1451,1528
+sub-20261318-0001,S46,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-14T03:41:47,92.29,False,1,checked,completed,97.4,94.1,,0,4,https://github.com/Peak-romance/my-challenge,1625,1227
+sub-20261319-0001,S47,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-17T22:44:18,1.24,False,1,checked,completed,71.0,63.6,,0,4,https://github.com/Peak-romance/my-challenge,1533,960
+sub-20261320-0001,S48,三班,ch-07,C8,部署、可观测与运维,2026-11-17T23:59:00,2026-11-13T22:09:27,97.83,False,1,checked,completed,73.7,69.5,,0,4,https://github.com/Peak-romance/my-challenge,1885,1061
+sub-20261321-0001,S01,一班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-23T18:30:40,5.47,False,1,needs_revision,returned_for_revision,88.9,78.4,README|AI日志,2,5,https://github.com/Peak-romance/my-challenge,0,1419
+sub-20261322-0001,S02,一班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-24T20:04:24,-20.09,True,1,checked,completed,86.8,73.1,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261323-0001,S03,一班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-18T01:47:57,142.18,False,1,checked,completed,77.4,74.6,,0,5,https://github.com/Peak-romance/my-challenge,728,1076
+sub-20261324-0001,S05,一班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-21T00:17:48,71.69,False,1,checked,completed,72.4,71.0,,0,5,https://github.com/Peak-romance/my-challenge,621,1181
+sub-20261325-0001,S07,一班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-23T17:34:19,6.41,False,1,checked,completed,69.4,67.0,,0,5,https://github.com/Peak-romance/my-challenge,1915,1617
+sub-20261326-0001,S08,一班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-23T10:14:13,13.75,False,1,needs_revision,returned_for_revision,73.4,58.6,AI日志|demo,2,5,https://github.com/Peak-romance/my-challenge,0,340
+sub-20261327-0001,S09,一班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-21T00:32:16,71.45,False,1,needs_revision,returned_for_revision,68.9,50.3,AI日志|AAR|demo,3,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261328-0002,S09,一班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-23T07:12:15,16.78,False,2,needs_revision,returned_for_revision,79.5,57.4,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261329-0001,S10,一班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-24T08:39:26,-8.67,True,1,checked,completed,73.5,61.4,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1814
+sub-20261330-0001,S11,一班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-21T23:20:35,48.64,False,1,checked,completed,87.6,87.1,README,1,5,https://github.com/Peak-romance/my-challenge,1837,881
+sub-20261331-0001,S12,一班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-23T18:36:30,5.37,False,1,checked,completed,74.0,64.8,README,1,5,https://github.com/Peak-romance/my-challenge,1021,0
+sub-20261332-0001,S15,一班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-23T11:21:21,12.63,False,1,needs_revision,returned_for_revision,75.0,62.4,README|AAR,2,5,https://github.com/Peak-romance/my-challenge,1188,0
+sub-20261333-0001,S16,一班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-18T11:51:15,132.13,False,1,checked,completed,68.8,64.8,,0,5,https://github.com/Peak-romance/my-challenge,2576,1562
+sub-20261334-0001,S17,二班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-23T18:20:07,5.65,False,1,checked,completed,82.5,72.0,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1090
+sub-20261335-0001,S18,二班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-24T13:03:58,-13.08,True,1,checked,completed,88.2,82.7,demo,1,5,https://github.com/Peak-romance/my-challenge,1603,769
+sub-20261336-0001,S19,二班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-18T08:26:56,135.53,False,1,checked,completed,84.3,77.2,,0,5,https://github.com/Peak-romance/my-challenge,712,866
+sub-20261337-0001,S20,二班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-21T14:42:43,57.27,False,1,checked,completed,74.0,68.7,,0,5,https://github.com/Peak-romance/my-challenge,2051,1391
+sub-20261338-0001,S22,二班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-23T19:49:17,4.16,False,1,needs_revision,returned_for_revision,61.7,56.0,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1106
+sub-20261339-0002,S22,二班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-26T08:56:02,-56.95,True,2,needs_revision,returned_for_revision,68.5,55.9,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1069
+sub-20261340-0001,S23,二班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-23T20:31:36,3.46,False,1,checked,completed,67.5,60.4,AAR,1,5,https://github.com/Peak-romance/my-challenge,744,0
+sub-20261341-0001,S25,二班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-22T07:43:14,40.26,False,1,checked,completed,74.7,69.3,,0,5,https://github.com/Peak-romance/my-challenge,1843,1706
+sub-20261342-0001,S26,二班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-23T17:15:49,6.72,False,1,checked,completed,79.4,61.6,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1573
+sub-20261343-0001,S27,二班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-20T13:07:35,82.86,False,1,checked,completed,81.4,71.3,demo,1,5,https://github.com/Peak-romance/my-challenge,1513,1258
+sub-20261344-0001,S28,二班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-20T01:10:34,94.81,False,1,needs_revision,returned_for_revision,58.6,56.3,,0,5,https://github.com/Peak-romance/my-challenge,1359,2017
+sub-20261345-0002,S28,二班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-21T13:08:42,58.84,False,2,checked,completed,65.3,61.8,,0,5,https://github.com/Peak-romance/my-challenge,2211,1488
+sub-20261346-0001,S32,二班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-23T22:34:57,1.4,False,1,checked,completed,78.9,75.5,,0,5,https://github.com/Peak-romance/my-challenge,1567,1071
+sub-20261347-0001,S33,三班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-21T12:46:01,59.22,False,1,needs_revision,returned_for_revision,74.7,63.4,AAR|demo,2,5,https://github.com/Peak-romance/my-challenge,1185,0
+sub-20261348-0001,S35,三班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-20T09:43:11,86.26,False,1,checked,completed,76.4,73.7,,0,5,https://github.com/Peak-romance/my-challenge,2545,2425
+sub-20261349-0001,S38,三班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-23T21:48:34,2.17,False,1,checked,completed,73.0,65.4,demo,1,5,https://github.com/Peak-romance/my-challenge,570,926
+sub-20261350-0001,S39,三班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-24T22:42:58,-22.73,True,1,checked,completed,71.4,64.6,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,457
+sub-20261351-0001,S40,三班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-21T04:49:03,67.17,False,1,checked,completed,76.3,69.0,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1185
+sub-20261352-0001,S41,三班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-24T00:55:20,-0.94,True,1,checked,completed,66.2,65.5,,0,5,https://github.com/Peak-romance/my-challenge,968,294
+sub-20261353-0001,S43,三班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-23T21:23:15,2.6,False,1,checked,completed,76.4,71.9,,0,5,https://github.com/Peak-romance/my-challenge,2159,815
+sub-20261354-0001,S44,三班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-20T04:12:40,91.77,False,1,checked,completed,75.4,63.5,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1388
+sub-20261355-0001,S46,三班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-25T01:44:54,-25.77,True,1,checked,completed,84.5,76.3,demo,1,5,https://github.com/Peak-romance/my-challenge,2019,1343
+sub-20261356-0001,S47,三班,ch-08,C9,自建评测基准,2026-11-23T23:59:00,2026-11-21T01:19:54,70.65,False,1,needs_revision,returned_for_revision,64.9,57.2,demo,1,5,https://github.com/Peak-romance/my-challenge,1306,1973
+sub-20261357-0001,S01,一班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-23T23:39:29,120.33,False,1,checked,completed,91.1,79.3,demo,1,6,https://github.com/Peak-romance/my-challenge,1588,1430
+sub-20261358-0001,S02,一班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-30T02:59:00,-27.0,True,1,needs_revision,returned_for_revision,64.2,50.4,README|AI日志|AAR,3,6,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261359-0001,S03,一班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T18:28:03,5.52,False,1,submitted,pending_teacher_review,83.0,,,0,6,https://github.com/Peak-romance/my-challenge,1443,1446
+sub-20261360-0001,S05,一班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T22:04:32,1.91,False,1,submitted,pending_teacher_review,69.6,,AI日志|AAR,2,6,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261361-0001,S06,一班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-23T06:01:57,137.95,False,1,needs_revision,returned_for_revision,64.2,51.6,README,1,6,https://github.com/Peak-romance/my-challenge,1395,1213
+sub-20261362-0002,S06,一班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-25T05:24:17,90.58,False,2,checked,completed,80.7,75.4,README,1,6,https://github.com/Peak-romance/my-challenge,1512,718
+sub-20261363-0001,S08,一班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T21:03:23,2.93,False,1,checked,completed,67.1,66.4,,0,6,https://github.com/Peak-romance/my-challenge,73,291
+sub-20261364-0001,S09,一班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-25T16:29:17,79.5,False,1,checked,completed,74.7,65.1,AI日志,1,6,https://github.com/Peak-romance/my-challenge,0,1573
+sub-20261365-0001,S11,一班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-29T23:56:58,-23.97,True,1,submitted,pending_teacher_review,82.5,,AAR,1,6,https://github.com/Peak-romance/my-challenge,839,0
+sub-20261366-0001,S12,一班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T20:52:40,3.11,False,1,checked,completed,77.2,72.5,,0,6,https://github.com/Peak-romance/my-challenge,1747,810
+sub-20261367-0001,S15,一班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-26T00:39:59,71.32,False,1,checked,completed,77.6,67.1,AI日志,1,6,https://github.com/Peak-romance/my-challenge,0,608
+sub-20261368-0001,S16,一班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-29T16:15:28,-16.27,True,1,submitted,pending_teacher_review,60.2,,README|AI日志,2,6,https://github.com/Peak-romance/my-challenge,0,980
+sub-20261369-0001,S17,二班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-23T14:21:30,129.62,False,1,submitted,pending_teacher_review,93.4,,,0,6,https://github.com/Peak-romance/my-challenge,2272,836
+sub-20261370-0001,S18,二班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-29T07:40:31,-7.69,True,1,checked,completed,86.5,81.5,demo,1,6,https://github.com/Peak-romance/my-challenge,1290,1371
+sub-20261371-0001,S20,二班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-23T11:15:15,132.73,False,1,submitted,pending_teacher_review,80.6,,,0,6,https://github.com/Peak-romance/my-challenge,2769,1778
+sub-20261372-0001,S21,二班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-27T08:09:03,39.83,False,1,checked,completed,78.8,68.7,AI日志,1,6,https://github.com/Peak-romance/my-challenge,0,1261
+sub-20261373-0001,S23,二班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T22:27:00,1.53,False,1,checked,completed,67.3,62.9,,0,6,https://github.com/Peak-romance/my-challenge,1357,1041
+sub-20261374-0001,S24,二班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T20:03:59,3.92,False,1,submitted,pending_teacher_review,70.1,,AI日志,1,6,https://github.com/Peak-romance/my-challenge,0,985
+sub-20261375-0001,S25,二班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T14:55:33,9.06,False,1,submitted,pending_teacher_review,70.2,,,0,6,https://github.com/Peak-romance/my-challenge,793,1030
+sub-20261376-0001,S26,二班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T08:31:25,15.46,False,1,checked,completed,85.9,86.2,,0,6,https://github.com/Peak-romance/my-challenge,1244,1559
+sub-20261377-0001,S27,二班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T23:22:46,0.6,False,1,checked,completed,79.1,72.4,demo,1,6,https://github.com/Peak-romance/my-challenge,0,1105
+sub-20261378-0001,S28,二班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-23T14:15:59,129.72,False,1,checked,completed,71.3,68.1,,0,6,https://github.com/Peak-romance/my-challenge,3287,1383
+sub-20261379-0001,S31,二班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T19:29:00,4.5,False,1,submitted,pending_teacher_review,88.9,,,0,6,https://github.com/Peak-romance/my-challenge,1800,1226
+sub-20261380-0001,S32,二班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-26T10:37:41,61.36,False,1,checked,completed,77.4,72.3,,0,6,https://github.com/Peak-romance/my-challenge,897,1115
+sub-20261381-0001,S33,三班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T20:02:51,3.94,False,1,needs_revision,returned_for_revision,61.8,58.7,,0,6,https://github.com/Peak-romance/my-challenge,1080,1576
+sub-20261382-0002,S33,三班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-30T04:08:07,-28.15,True,2,checked,completed,76.6,74.4,,0,6,https://github.com/Peak-romance/my-challenge,1659,926
+sub-20261383-0001,S35,三班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T20:21:53,3.62,False,1,checked,completed,72.3,63.0,AI日志,1,6,https://github.com/Peak-romance/my-challenge,0,1053
+sub-20261384-0001,S36,三班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T17:14:29,6.74,False,1,submitted,pending_teacher_review,77.3,,,0,6,https://github.com/Peak-romance/my-challenge,1501,1396
+sub-20261385-0001,S37,三班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-24T05:27:09,114.53,False,1,submitted,pending_teacher_review,79.8,,,0,6,https://github.com/Peak-romance/my-challenge,2167,1540
+sub-20261386-0001,S38,三班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-25T21:20:54,74.63,False,1,checked,completed,84.4,81.9,,0,6,https://github.com/Peak-romance/my-challenge,1818,1084
+sub-20261387-0001,S39,三班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T21:22:20,2.61,False,1,submitted,pending_teacher_review,77.0,,AI日志,1,6,https://github.com/Peak-romance/my-challenge,0,874
+sub-20261388-0001,S46,三班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T21:35:30,2.39,False,1,needs_revision,returned_for_revision,87.2,72.9,README|AI日志,2,6,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261389-0001,S47,三班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-28T20:47:48,3.19,False,1,submitted,pending_teacher_review,64.4,,README|demo,2,6,https://github.com/Peak-romance/my-challenge,1419,633
+sub-20261390-0001,S48,三班,ch-09,C10,自建 Agent 运行时,2026-11-28T23:59:00,2026-11-25T08:33:38,87.42,False,1,submitted,pending_teacher_review,62.6,,,0,6,https://github.com/Peak-romance/my-challenge,1313,1615
+sub-20261391-0001,S01,一班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-28T09:29:17,86.5,False,1,submitted,pending_teacher_review,85.0,,,0,5,https://github.com/Peak-romance/my-challenge,1500,949
+sub-20261392-0001,S02,一班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-30T05:09:49,42.82,False,1,submitted,pending_teacher_review,84.6,,,0,5,https://github.com/Peak-romance/my-challenge,1784,1690
+sub-20261393-0001,S05,一班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-02T13:38:58,-13.67,True,1,submitted,pending_teacher_review,66.3,,README|AAR,2,5,https://github.com/Peak-romance/my-challenge,503,0
+sub-20261394-0001,S07,一班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-28T06:52:15,89.11,False,1,submitted,pending_teacher_review,79.9,,demo,1,5,https://github.com/Peak-romance/my-challenge,3474,1735
+sub-20261395-0001,S09,一班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T11:41:40,12.29,False,1,needs_revision,returned_for_revision,66.1,52.4,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,764
+sub-20261396-0001,S10,一班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-29T17:59:54,53.98,False,1,checked,completed,80.6,81.4,,0,5,https://github.com/Peak-romance/my-challenge,1079,823
+sub-20261397-0001,S11,一班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-29T01:29:15,70.5,False,1,submitted,pending_teacher_review,90.4,,AAR,1,5,https://github.com/Peak-romance/my-challenge,1432,0
+sub-20261398-0001,S12,一班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-26T23:21:48,120.62,False,1,checked,completed,75.9,73.7,,0,5,https://github.com/Peak-romance/my-challenge,1772,1602
+sub-20261399-0001,S13,一班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-30T01:12:23,46.78,False,1,submitted,pending_teacher_review,83.2,,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,562
+sub-20261400-0001,S15,一班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-28T11:35:12,84.4,False,1,submitted,pending_teacher_review,83.9,,README|AAR,2,5,https://github.com/Peak-romance/my-challenge,2327,0
+sub-20261401-0001,S17,二班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-02T19:51:33,-19.88,True,1,checked,completed,70.2,63.0,demo,1,5,https://github.com/Peak-romance/my-challenge,531,849
+sub-20261402-0001,S18,二班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-29T22:24:41,49.57,False,1,submitted,pending_teacher_review,96.0,,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1141
+sub-20261403-0001,S19,二班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T05:43:40,18.26,False,1,submitted,pending_teacher_review,87.9,,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1622
+sub-20261404-0001,S22,二班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-26T08:43:04,135.27,False,1,checked,completed,74.8,72.6,README,1,5,https://github.com/Peak-romance/my-challenge,2113,1284
+sub-20261405-0001,S23,二班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T19:12:21,4.78,False,1,submitted,pending_teacher_review,74.7,,,0,5,https://github.com/Peak-romance/my-challenge,2090,1363
+sub-20261406-0001,S24,二班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T13:28:35,10.51,False,1,submitted,pending_teacher_review,79.2,,AI日志|demo,2,5,https://github.com/Peak-romance/my-challenge,0,869
+sub-20261407-0001,S25,二班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-02T13:49:31,-13.84,True,1,needs_revision,returned_for_revision,61.4,49.5,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,519
+sub-20261408-0001,S26,二班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-27T12:52:15,107.11,False,1,submitted,pending_teacher_review,86.1,,,0,5,https://github.com/Peak-romance/my-challenge,2697,1613
+sub-20261409-0001,S27,二班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-26T09:02:51,134.94,False,1,submitted,pending_teacher_review,77.3,,,0,5,https://github.com/Peak-romance/my-challenge,1464,1472
+sub-20261410-0001,S31,二班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-29T09:36:07,62.38,False,1,submitted,pending_teacher_review,96.1,,AI日志,1,5,https://github.com/Peak-romance/my-challenge,0,1347
+sub-20261411-0001,S32,二班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-30T13:46:59,34.2,False,1,checked,completed,80.1,75.0,,0,5,https://github.com/Peak-romance/my-challenge,2370,1450
+sub-20261412-0001,S33,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T21:56:31,2.04,False,1,submitted,pending_teacher_review,68.1,,,0,5,https://github.com/Peak-romance/my-challenge,1097,1097
+sub-20261413-0001,S34,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-27T11:38:18,108.34,False,1,submitted,pending_teacher_review,68.2,,,0,5,https://github.com/Peak-romance/my-challenge,1740,1322
+sub-20261414-0001,S35,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T22:10:19,1.81,False,1,needs_revision,returned_for_revision,66.3,54.0,AAR|demo,2,5,https://github.com/Peak-romance/my-challenge,1093,0
+sub-20261415-0001,S36,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T21:57:17,2.03,False,1,submitted,pending_teacher_review,75.2,,,0,5,https://github.com/Peak-romance/my-challenge,1418,1111
+sub-20261416-0001,S37,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T15:00:21,8.98,False,1,needs_revision,returned_for_revision,76.4,62.4,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261417-0002,S37,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-03T23:42:25,-47.72,True,2,checked,completed,93.3,87.7,,0,5,https://github.com/Peak-romance/my-challenge,1978,1520
+sub-20261418-0001,S38,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-29T00:28:12,71.51,False,1,checked,completed,85.9,82.9,,0,5,https://github.com/Peak-romance/my-challenge,1320,1377
+sub-20261419-0001,S39,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T19:39:34,4.32,False,1,submitted,pending_teacher_review,80.5,,README|AAR,2,5,https://github.com/Peak-romance/my-challenge,558,0
+sub-20261420-0001,S40,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T22:23:26,1.59,False,1,checked,completed,65.3,61.6,,0,5,https://github.com/Peak-romance/my-challenge,1182,681
+sub-20261421-0001,S41,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T18:41:45,5.29,False,1,checked,completed,70.5,71.2,,0,5,https://github.com/Peak-romance/my-challenge,987,332
+sub-20261422-0001,S42,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-26T08:13:59,135.75,False,1,checked,completed,71.2,62.1,AAR,1,5,https://github.com/Peak-romance/my-challenge,2165,0
+sub-20261423-0001,S43,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T21:07:25,2.86,False,1,needs_revision,returned_for_revision,76.6,61.4,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261424-0002,S43,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-04T15:41:07,-63.7,True,2,needs_revision,returned_for_revision,83.3,66.2,AI日志|AAR,2,5,https://github.com/Peak-romance/my-challenge,0,0
+sub-20261425-0001,S46,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T18:28:15,5.51,False,1,submitted,pending_teacher_review,83.0,,README,1,5,https://github.com/Peak-romance/my-challenge,543,275
+sub-20261426-0001,S47,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-12-01T16:51:13,7.13,False,1,checked,completed,71.7,70.4,AAR,1,5,https://github.com/Peak-romance/my-challenge,2794,0
+sub-20261427-0001,S48,三班,ch-10,C10H,Agent 硬化与安全边界,2026-12-01T23:59:00,2026-11-27T02:43:44,117.25,False,1,submitted,pending_teacher_review,78.5,,,0,5,https://github.com/Peak-romance/my-challenge,2352,1723

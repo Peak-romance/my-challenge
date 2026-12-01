@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C6A · 提交数据仪表盘</title>
+<meta name="description" content="48 名学生 × 10 个挑战的提交数据仪表盘：口径可切换、洞察可复核、零依赖离线运行。">
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-row">
+    <div class="brand">
+      <div class="logo">C6A</div>
+      <div>
+        <h1>提交数据仪表盘</h1>
+        <p class="sub">从评审者到系统构建者 · 48 名学生 × 10 个挑战 · 一份口径可切换的提交数据看板</p>
+      </div>
+    </div>
+    <div class="badges">
+      <span class="badge warn"><span class="dot"></span>样例数据 · 脱敏合成</span>
+      <span class="badge"><span class="dot"></span>零依赖 · 离线可运行</span>
+      <span class="badge" id="badge-scale">385 条唯一提交 / 480 个应交槽位</span>
+    </div>
+  </div>
+
+  <div class="controls">
+    <div class="ctl">
+      <label>统计单位</label>
+      <div class="seg" id="seg-unit">
+        <button data-v="submission" aria-pressed="false">提交记录</button>
+        <button data-v="pair" aria-pressed="true">学生×挑战</button>
+        <button data-v="student" aria-pressed="false">学生</button>
+      </div>
+    </div>
+    <div class="ctl">
+      <label>班级</label>
+      <select id="sel-class"><option>全部</option><option>一班</option><option>二班</option><option>三班</option></select>
+    </div>
+    <div class="ctl">
+      <label>系列</label>
+      <select id="sel-series"></select>
+    </div>
+    <div class="ctl">
+      <label>未终审记录</label>
+      <div class="seg" id="seg-pending">
+        <button data-v="exclude" aria-pressed="true">排除</button>
+        <button data-v="zero" aria-pressed="false">当 0 分</button>
+      </div>
+    </div>
+    <div class="spacer"></div>
+    <div class="hint" id="hint">当前口径：按「学生×挑战」去重 · 未终审记录不计入均分</div>
+  </div>
+
+  <div class="sheet">
+    <div class="kpis" id="kpis"></div>
+  </div>
+</header>
+
+<main class="pad">
+
+  <div class="grid g-7-5">
+    <section class="card">
+      <div class="card-h">
+        <h2>什么时候交，和交得怎么样</h2>
+        <span class="tag">相对截止时间分桶</span>
+      </div>
+      <p class="card-p">柱＝该时段的提交量，折线＝该时段的终审平均分。越靠右越接近截止，均分整体走低。</p>
+      <div class="legend">
+        <span><i style="background:#c9d7fb"></i>提交量</span>
+        <span><i style="background:#d93a3a"></i>终审均分</span>
+      </div>
+      <div id="c-timing"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-h">
+        <h2>交付物缺什么最多</h2>
+        <span class="tag">按最终提交计</span>
+      </div>
+      <p class="card-p">全量样本：一件不缺的终审均分 75.9，至少缺一件的 68.5——差 7.4 分。</p>
+      <div id="c-missing"></div>
+      <p class="card-p" style="margin:10px 0 0;padding-top:9px;border-top:1px dashed var(--line)">
+        缺的那一件恰好是<b>最容易自动检查</b>的一件：AI 日志是纯文本、位置固定、文件名可枚举。
+        比起反复强调"要写日志"，提交前的机器预检更能把这些分捞回来。
+      </p>
+    </section>
+  </div>
+
+  <div class="grid g-7-5">
+    <section class="card">
+      <div class="card-h">
+        <h2>每个挑战的参与、按时与缺件</h2>
+        <span class="tag">横轴＝挑战序列（时间顺序）</span>
+      </div>
+      <p class="card-p">全量样本：参与率从开局的 91.7% 跌到 C10 的 66.7%，最后一次回到 72.9%——掉队是渐进的，且在最高难度处断崖。</p>
+      <div class="legend">
+        <span><i style="background:#2f6bff"></i>参与率</span>
+        <span><i style="background:#f0c48a"></i>缺件率</span>
+        <span><i style="background:#d93a3a"></i>按时率</span>
+      </div>
+      <div id="c-challenge"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-h">
+        <h2>返修漏斗：打回之后真的改了吗</h2>
+        <span class="tag">被判返修 → 重交 → 通过</span>
+      </div>
+      <p class="card-p">全量样本：88 条被判返修 → 42 条真的重交 → 34 条过关。重交的人平均涨 11.7 分，但一半没回来。</p>
+      <div id="c-funnel"></div>
+    </section>
+  </div>
+
+  <div class="grid">
+    <section class="card">
+      <div class="card-h">
+        <h2>AI 初评 vs 教师终审：偏差在哪里</h2>
+        <span class="tag">每个点＝一次已终审的提交</span>
+      </div>
+      <p class="card-p">对角虚线是"完全一致"。绝大多数点落在虚线<b>下方</b>——AI 给分系统性偏高，且缺件的提交偏得更多。</p>
+      <div class="legend">
+        <span><i style="background:#2f6bff"></i>交付物齐全</span>
+        <span><i style="background:#e8871e"></i>至少缺一件</span>
+        <span><i style="background:#d93a3a"></i>偏差 &gt; 15 分</span>
+      </div>
+      <div id="c-scatter"></div>
+    </section>
+  </div>
+
+  <div class="grid">
+    <section class="card">
+      <div class="card-h">
+        <h2>三个班横向对比</h2>
+        <span class="tag">同一口径下比较，避免"班越小越吃亏"</span>
+      </div>
+      <p class="card-p">全量样本：参与率相差 5.6 个百分点，终审均分只差 1.4 分——参与度差异没有转化为成绩差异。</p>
+      <div id="c-class"></div>
+    </section>
+  </div>
+
+  <div class="sec-h">
+    <h2>数据洞察</h2>
+    <span>全部基于下方这份数据，<span class="num">n = 385</span> 条唯一提交；每条结论都可用 <code>data/analyze.py</code> 复算</span>
+    <div class="rule"></div>
+  </div>
+
+  <div class="insights">
+    <article class="ins">
+      <span class="no">01</span>
+      <h3>卡点提交不是"性格问题"，是会掉分的</h3>
+      <div class="body">提前 3 天以上提交的终审均分 <b>76.4</b>，截止前 6 小时内只有 <b>70.4</b>，差 <b>6.0</b> 分。而 <b>42.6%</b> 的提交集中在最后 6 小时或逾期。</div>
+      <div class="act">把提醒从"截止当天"提前到"截止前 24 小时"，覆盖的是那 42.6% 的人</div>
+    </article>
+
+    <article class="ins">
+      <span class="no">02</span>
+      <h3>AI 初评系统性偏高 6.5 分，越缺件越偏高</h3>
+      <div class="body">已终审样本中 <b>95%</b> 的提交被 AI 打了高于教师的分。缺件的提交平均偏差 <b>+9.7</b>，齐全的只有 <b>+3.3</b>——AI 更相信"文件在不在"，而不是"内容行不行"。</div>
+      <div class="act">把"缺件检测"放在 AI 评分之前，先扣结构性分，再谈内容分</div>
+    </article>
+
+    <article class="ins">
+      <span class="no">03</span>
+      <h3>最高性价比的干预：一份 AI 日志</h3>
+      <div class="body">缺 AI 日志的占 <b>26.2%</b>，是四类交付物里最常缺的；而有缺件的提交终审均分低 <b>7.4</b> 分。缺的这一件，恰好是最容易在提交前自动检查出来的。</div>
+      <div class="act">提交前一键预检四件套，可挽回的分数比任何"讲道理"都多</div>
+    </article>
+
+    <article class="ins">
+      <span class="no">04</span>
+      <h3>打回 ≠ 改进：一半的人根本没回来</h3>
+      <div class="body"><b>22.9%</b> 的提交被判返修，其中只有 <b>47.7%</b> 真的重交，<b>52.3%</b> 就此沉没。但重交的人平均涨 <b>11.7</b> 分——返修机制的价值全部集中在愿意回来的人身上。</div>
+      <div class="act">打回必须带"最后一次提交时间"和"必改三条"，否则等于放弃一半学生</div>
+    </article>
+
+    <article class="ins">
+      <span class="no">05</span>
+      <h3>掉队是渐进的：前半程 86.7%，后半程 73.8%</h3>
+      <div class="body">参与率在 10 个挑战里持续下滑，<b>8 人（16.7%）</b>最终只交了 ≤6 个挑战。等到最后一个挑战才看"谁没交"，已经晚了 5 周。</div>
+      <div class="act">把"参与率"作为先行指标按周监控，比看最终平均分更早发现风险</div>
+    </article>
+
+    <article class="ins" style="background:linear-gradient(180deg,#fbfcff,#fff);border-color:#dce6ff">
+      <span class="no">06</span>
+      <h3>最反直觉的一条：参与度差异没变成成绩差异</h3>
+      <div class="body">三个班参与率差 <b>5.6</b> 个百分点（83.1% / 77.5% / 80.0%），终审均分却只差 <b>1.4</b> 分（72.8 / 72.4 / 71.4）。<em>"交得多"和"交得好"是两件事</em>，用参与率给班级排名会得出错误结论。</div>
+      <div class="act">参与率用于发现风险学生，均分用于评价质量，两者不可互相替代</div>
+    </article>
+  </div>
+
+  <div class="sec-h">
+    <h2>口径陷阱：同一个指标，两种算法</h2>
+    <span>这三组数字都是"对的"，差别只在于你选了哪个口径</span>
+    <div class="rule"></div>
+  </div>
+
+  <div class="pits">
+    <article class="pit">
+      <h3>① 参与率：重交被算成了新参与</h3>
+      <div class="ab">
+        <div class="half bad"><div class="lab">按提交条数<br>427 / 480</div><div class="val">89.0%</div></div>
+        <div class="half ok"><div class="lab">按唯一(学生,挑战)<br>385 / 480</div><div class="val">80.2%</div></div>
+      </div>
+      <p>差 8.8 个百分点。返修重交会产生第二条记录，直接除以槽位数会把参与率抬高 11%（相对误差）。任何"参与率"都必须先声明去重键。</p>
+    </article>
+
+    <article class="pit">
+      <h3>② 平均分：未终审的空值被当成 0 分</h3>
+      <div class="ab">
+        <div class="half bad"><div class="lab">空值按 0 分<br>分母 385</div><div class="val">65.8</div></div>
+        <div class="half ok"><div class="lab">排除未终审<br>分母 351</div><div class="val">72.2</div></div>
+      </div>
+      <p>差 6.4 分。空值的含义是"还没评"，不是"得了零分"。把未完成的流程当成失败结果，会让整个班看起来比实际差一个档次。</p>
+    </article>
+
+    <article class="pit">
+      <h3>③ 按时率：重交通常在截止之后</h3>
+      <div class="ab">
+        <div class="half bad"><div class="lab">全部记录<br>含 42 条重交</div><div class="val">82.0%</div></div>
+        <div class="half ok"><div class="lab">仅首次提交<br>n = 385</div><div class="val">88.3%</div></div>
+      </div>
+      <p>差 6.3 个百分点。重交本来就发生在打回之后，把它算进"是否按时"等于惩罚了听话的学生。按时率的分母只应该是首次提交。</p>
+    </article>
+  </div>
+
+  <footer>
+    <p><b>数据来源与诚实性声明。</b>本页数据是按平台（EduSeed）真实字段结构生成的<b>脱敏合成样例</b>（48 人 / 10 挑战 / 427 条记录），固定随机种子 <code>20261201</code> 可逐字节复现，用于演示"口径如何影响结论"。它不代表任何真实班级，页面所有结论仅在本数据集内成立。</p>
+    <p>复现方式：<code>python data/generate_data.py</code> 生成数据 → <code>python data/analyze.py</code> 复算本页所有数字 → 直接用浏览器打开本文件。仪表盘零依赖、无 CDN、断网可用。</p>
+  </footer>
+</main>
+
+<div id="tip"></div>
+<script>
+{{DATA}}
+</script>
+<script>
+{{JS}}
+</script>
+</body>
+</html>
