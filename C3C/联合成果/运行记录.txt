@@ -1,0 +1,81 @@
+运行环境：Windows 11 / Node v22.22.2 / Chrome 无头渲染
+采集时间：2026-12-01 20:50 (GMT+8)
+工作目录：D://C3C//联合成果
+
+### 1. 引擎自检  node core/ledger.js --selftest
+
+TimeLedger 自检 | engine 1.2.0 | schema v2
+----------------------------------------------------------------
+PASS  parseMinutes 纯数字
+PASS  parseMinutes 1h30m
+PASS  parseMinutes 1.5h
+PASS  parseMinutes 1:30
+PASS  parseMinutes 非法输入返回 null
+PASS  formatDuration 90
+PASS  formatDuration 60
+PASS  isValidDateStr 拦截 2026-02-31
+PASS  weekStart 周日归入上一周周一
+PASS  weekRange 返回 7 天
+PASS  非法条目返回结构化错误
+PASS  单条超 1440 分钟被拒
+PASS  合法条目构造成功
+PASS  tags 去重且去 #
+PASS  v1 迁移到 v2 并补 id/tags
+PASS  迁移幂等
+PASS  sumMinutes
+PASS  aggregateByCategory 首位为 deep
+PASS  aggregateByCategory 占比之和为 1
+PASS  aggregateByDay
+PASS  filterEntries 区间含端点
+PASS  filterEntries 分类过滤
+PASS  summary 深度占比
+PASS  CSV 往返条目数一致
+PASS  CSV 往返不丢备注分隔符
+PASS  合并去重
+PASS  同一份 CSV 导入两次不翻倍（幂等）
+PASS  id 稳定：同内容两次构造得到同一 id
+----------------------------------------------------------------
+合计 28 项：通过 28，失败 0
+退出码：0
+
+### 2. 演示报告  node core/ledger.js --demo
+
+TimeLedger 演示报告 | engine 1.2.0
+================================================================
+导入：24 条有效，2 条被拒
+  第 26 行被拒：日期必须是真实存在的 YYYY-MM-DD
+  第 27 行被拒：分类必须是 deep / meeting / admin / learn / rest 之一
+
+【2026-11-23 ~ 2026-11-29 这一周】
+  总时长    14h05（11 条，活跃 5 天）
+  深度占比  76%
+
+  分类占比：
+    深度工作  ####################### 10h45 (76%)
+    会议沟通  ### 1h35 (11%)
+    事务杂项  ## 50m (6%)
+    学习输入  # 40m (5%)
+    休息恢复  # 15m (2%)
+
+  逐日：
+    2026-11-23 周一 ============= 3h10
+    2026-11-24 周二 ============== 3h30
+    2026-11-25 周三 =========== 2h45
+    2026-11-26 周四 ========== 2h30
+    2026-11-27 周五 ========= 2h10
+    2026-11-28 周六 · 0m
+    2026-11-29 周日 · 0m
+
+  洞察：
+    · 投入最多的是「深度工作」，10h45，占 76%。
+    · 深度工作占比 76%，结构健康。
+    · 单日峰值在 2026-11-24（周二），3h30。
+    · 活跃 5 天，活跃日均 2h49。
+
+================================================================
+CSV 导出预览（前 3 行）：
+date,category,minutes,note,tags
+2026-11-23,deep,140,周计划：互检清单,引擎
+2026-11-23,meeting,50,冲突裁决会议,协作
+2026-11-24,deep,150,引擎 1.2 收口 + 自检,引擎
+退出码：0
